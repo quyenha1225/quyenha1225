@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=300&section=header&text=✈️%20Ha%20Van%20Vo%20Quyen%20🚀&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20|%20AI%20Developer%20|%20CyberSecurity%20Enthusiast&descAlignY=55&descAlign=50" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0284C7,100:06B6D4&height=300&section=header&text=✈️%20Ha%20Van%20Vo%20Quyen%20🚀&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20|%20AI%20Developer%20|%20CyberSecurity%20Enthusiast&descAlignY=55&descAlign=50" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Welcome+to+my+Digital+Universe+%F0%9F%8C%8C;Software+Developer+in+Progress+%F0%9F%9A%80;AI+%2F+ML+Explorer+%F0%9F%A4%96;Cyber+Security+Future+Specialist+%F0%9F%9B%A1%EF%B8%8F;Arena+of+Valor+Carry+%F0%9F%8E%AE" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Welcome+to+my+Digital+Universe+%F0%9F%8C%8C;Software+Developer+in+Progress+%F0%9F%9A%80;AI+%2F+ML+Explorer+%F0%9F%A4%96;Cyber+Security+Future+Specialist+%F0%9F%9B%A1%EF%B8%8F;Arena+of+Valor+Carry+%F0%9F%8E%AE" />
 
 </div>
 
@@ -52,9 +52,9 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=quyenha1225&show_icons=true&theme=tokyonight&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=quyenha1225&show_icons=true&theme=ocean_dark&border_color=0EA5E9&border_radius=10" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quyenha1225&layout=compact&theme=tokyonight&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quyenha1225&layout=compact&theme=ocean_dark&border_color=0EA5E9&border_radius=10" />
 
 </div>
 
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=quyenha1225&theme=tokyonight&hide_border=false&border_radius=10" />
+<img width="100%" src="https://streak-stats.demolab.com?user=quyenha1225&theme=ocean-dark&hide_border=false&border=0EA5E9&border_radius=10" />
 
 </div>
 
@@ -86,7 +86,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=quyenha1225&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
+<img src="https://github-profile-trophy.vercel.app/?username=quyenha1225&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" />
 
 </div>
 
@@ -97,23 +97,23 @@
 <div align="center">
 
 <a href="https://github.com/quyenha1225">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <a href="https://facebook.com/USERNAME_FACEBOOK">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Facebook-0369A1?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/USERNAME_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:quyenha419@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://discord.com">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Discord-06B6D4?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
 </div>
@@ -122,7 +122,7 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=quyenha1225&label=Profile+Views&color=8B5CF6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=quyenha1225&label=Profile+Views&color=0EA5E9&style=for-the-badge" />
 
 <br><br>
 
