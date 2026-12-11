@@ -97,7 +97,8 @@
 
 <img width="100%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=quyenha1225&background=071B16&border=14532D&stroke=14532D&ring=00E5A0&fire=34D399&currStreakNum=FFFFFF&currStreakLabel=00E5A0&sideNums=D1FAE5&sideLabels=6EE7B7&dates=94A3B8&border_radius=10" />
 
-<img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=quyenha1225&bg_color=071B16&color=6EE7B7&line=00E5A0&point=FFFFFF&area=true&area_color=059669&hide_border=true" />
+<img width="100%" alt="GitHub activity graph"
+src="https://gitshine.com/graph?username=quyenha1225&bg_color=071B16&color=6EE7B7&line=00E5A0&point=FFFFFF&area=true&area_color=059669&hide_border=true" />
 
 </div>
 
@@ -121,11 +122,10 @@
 
 <div align="center">
 
-<img alt="GitHub trophies" src="https://github-profile-trophy-liard-delta.vercel.app/?username=quyenha1225&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1" />
+<img width="100%" alt="GitHub trophies"
+src="https://gitshine.com/trophy?username=quyenha1225&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1" />
 
 </div>
-
----
 
 ## 07 / Connect With Me
 
